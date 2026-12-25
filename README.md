@@ -1,1 +1,0 @@
-# dmit-stock-monitor
